@@ -1,0 +1,33 @@
+# Python and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.mpl-cache/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+# Generated datasets and experiment outputs
+/dataset/raw/
+/dataset/prepared/
+/dataset/tmp*/
+/dataset/manifest.tmp
+/results/
+/results-*/
+*.joblib
+*.parquet
+*.part
+*.range-*
+*.log
+
+# Local drafts, reference documents and editor lock files
+/.report-DT018/
+/origin.docx
+/1150080071_NguyenHoangPhuc_11DHCNPM1_CK_45trang.docx
+/tmp*.png
+.~lock.*#
+~$*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,70 @@
+year,split,family,shared,rows
+2017,train,Benign,False,1140279
+2017,train,Benign,True,6054
+2017,train,Bot,False,755
+2017,train,Brute force,False,6102
+2017,train,Brute force,True,5
+2017,train,DDoS,False,92117
+2017,train,DoS,False,130089
+2017,train,DoS,True,44
+2017,train,Heartbleed,False,11
+2017,train,Infiltration,False,30
+2017,train,Port scan,False,1339
+2017,train,Web,False,1281
+2017,validation,Benign,False,217950
+2017,validation,Benign,True,1110
+2017,validation,Bot,False,195
+2017,validation,Brute force,False,1220
+2017,validation,Brute force,True,3
+2017,validation,DDoS,False,19851
+2017,validation,DoS,False,34858
+2017,validation,DoS,True,18
+2017,validation,Infiltration,False,3
+2017,validation,Port scan,False,162
+2017,validation,Web,False,177
+2017,test,Benign,False,240405
+2017,test,Benign,True,1345
+2017,test,Bot,False,279
+2017,test,Brute force,False,1600
+2017,test,DDoS,False,15991
+2017,test,DoS,False,25996
+2017,test,DoS,True,17
+2017,test,Infiltration,False,1
+2017,test,Port scan,False,311
+2017,test,Web,False,549
+2018,train,Benign,False,5914274
+2018,train,Benign,True,5269
+2018,train,Bot,False,107268
+2018,train,Brute force,False,64588
+2018,train,Brute force,True,14
+2018,train,DDoS,False,539539
+2018,train,DDoS,True,72
+2018,train,DoS,False,99727
+2018,train,DoS,True,611
+2018,train,Infiltration,False,34848
+2018,train,Infiltration,True,18
+2018,validation,Benign,False,1272774
+2018,validation,Benign,True,1173
+2018,validation,Bot,False,21940
+2018,validation,Brute force,False,10976
+2018,validation,Brute force,True,3
+2018,validation,DDoS,False,83636
+2018,validation,DDoS,True,12
+2018,validation,DoS,False,35195
+2018,validation,DoS,True,146
+2018,validation,Infiltration,False,3387
+2018,validation,Infiltration,True,3
+2018,validation,Web,False,231
+2018,validation,Web,True,1
+2018,test,Benign,False,1282298
+2018,test,Benign,True,1169
+2018,test,Bot,False,14066
+2018,test,Brute force,False,18380
+2018,test,Brute force,True,4
+2018,test,DDoS,False,115696
+2018,test,DDoS,True,7
+2018,test,DoS,False,22012
+2018,test,DoS,True,90
+2018,test,Infiltration,False,10493
+2018,test,Infiltration,True,4
+2018,test,Web,False,404
